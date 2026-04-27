@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Puff!</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="row1">
+      <h1>PUFF!</h1>
+      <p class="task" id="task">Task: Clear the reef of plankton, dodge predators</p>
+    </div>
+    <div class="row2">
+      <div class="stat">
+        <span class="lab">Plankton</span>
+        <span class="val" id="progress">0/0</span>
+      </div>
+      <div class="stat">
+        <span class="lab">Score</span>
+        <span class="val" id="score">00000</span>
+      </div>
+      <div class="stat">
+        <span class="lab">Lives</span>
+        <span class="val lives" id="lives">●●●</span>
+      </div>
+      <div class="stat">
+        <span class="lab">Puffed</span>
+        <span class="val puffed" id="puffed">—</span>
+      </div>
+      <div class="stat">
+        <span class="lab">Best</span>
+        <span class="val" id="best">00000</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <main></main>
+
+    <aside class="controls">
+      <fieldset>
+        <legend>Pufferfish</legend>
+        <label class="slider-label">
+          <span>Size</span>
+          <input type="range" id="size" min="0.7" max="1.6" step="0.05" value="1">
+        </label>
+        <div class="swatch-label">Color</div>
+        <div class="swatches">
+          <button class="swatch active" data-color="255,200,80" style="background:#ffc850" title="Sunny"></button>
+          <button class="swatch" data-color="255,120,140" style="background:#ff788c" title="Coral"></button>
+          <button class="swatch" data-color="120,220,255" style="background:#78dcff" title="Aqua"></button>
+          <button class="swatch" data-color="180,150,255" style="background:#b496ff" title="Lavender"></button>
+          <button class="swatch" data-color="160,255,180" style="background:#a0ffb4" title="Mint"></button>
+          <button class="swatch" data-color="255,170,210" style="background:#ffaad2" title="Rose"></button>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Ocean</legend>
+        <label><input type="checkbox" id="coral" checked> Coral</label>
+        <label><input type="checkbox" id="seaweed" checked> Seaweed</label>
+        <label><input type="checkbox" id="jellyfish"> Jellyfish</label>
+        <label><input type="checkbox" id="schools"> Fish schools</label>
+        <label><input type="checkbox" id="ambient" checked> Ambient bubbles</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Threats</legend>
+        <label><input type="checkbox" id="dolphin"> Dolphin chase</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Game</legend>
+        <button id="pause">Pause (P)</button>
+        <button id="mute">Mute (M)</button>
+        <button id="restart">Restart</button>
+      </fieldset>
+    </aside>
+  </div>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
